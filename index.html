@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfólio de Guilherme Pinto</title>
+<meta name="claude:search" content="Portfólio pessoal de Guilherme Jean Reinheimer Pinto, com três projetos de back-end em Python e três de ciência de dados. A página abre com um gráfico da produtividade do milho no Brasil desenhado como uma plantação, e traz resultados, experiência, formação e contato.">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--campo:#0f3d2a;--folha:#5fbf4a;--milho:#ffd140;--bg:light-dark(#fff,#0b1c14);--ink:light-dark(#12251b,#eaf3ec);--fraco:light-dark(#4c6256,#a5bbad);--linha:light-dark(#cfdcd2,#2a4436);--forte:light-dark(#1b6b3a,#8fdc79)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,44px)}h3{font-size:24px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--milho);outline-offset:3px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.topo{background:var(--campo);color:#fff;padding:24px max(5vw,16px) 0}
+.topo nav{display:flex;flex-wrap:wrap;gap:4px 24px}.topo nav a{padding:10px 0;text-decoration:none;font-weight:500}.topo nav a:hover{text-decoration:underline}
+.topo h1{font-size:clamp(38px,6vw,52px);margin-top:clamp(28px,5vw,56px);max-width:17ch}
+.topo .sub{margin-top:18px;font-size:19px;color:#d5e8d9}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.botoes a{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--milho)}
+.botoes a:first-child{background:var(--milho);color:#12251b}
+.lavoura{display:flex;align-items:flex-end;gap:clamp(1px,.35vw,5px);height:clamp(190px,30vw,330px);margin-top:36px;border-bottom:6px solid #6b4a2b}
+.lavoura i{flex:1;background:var(--folha);border-radius:99px 99px 0 0}.lavoura i:last-child,.lavoura i.max{background:var(--milho)}
+.leg{display:flex;justify-content:space-between;gap:16px;font-size:14px;color:#d5e8d9;padding:10px 0 20px}.leg span:nth-child(2){text-align:center}
+</style>
+<header class="topo"><div class="in">
+<nav aria-label="Seções"><a href="#dados">Ciência de dados</a><a href="#backend">Back-end</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></nav>
+<h1>Guilherme Pinto, do campo e da fábrica para os dados</h1>
+<p class="sub">Técnico em agropecuária com experiência na indústria de máquinas agrícolas. Estudo Ciência de Dados e Back-end Python na EBAC e crio projetos sobre problemas que conheço de perto.</p>
+<div class="botoes"><a href="#dados">Ver projetos</a><a href="https://github.com/Guilherme-jean">GitHub</a></div>
+<div class="lavoura" id="lavoura" role="img" aria-label="Produtividade do milho no Brasil por ano: de 1,3 tonelada por hectare em 1961 para 5,1 em 2018"></div>
+<div class="leg"><span>1961: 1,3 t/ha</span><span>Produtividade do milho no Brasil. Fonte: FAO</span><span>2018: 5,1 t/ha</span></div>
+</div></header>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:12px 48px;padding:34px 0;border-top:2px solid var(--linha);margin-top:34px}
+.proj+.proj{margin-top:0}.num{white-space:nowrap;font:700 clamp(54px,6.4vw,84px)/.9 "Familjen Grotesk",system-ui,sans-serif;color:var(--forte)}
+.num+p{margin-top:10px;color:var(--fraco);font-size:16px}.proj h3+p{margin-top:10px}.proj ul{margin:14px 0 0;padding-left:20px}.proj li{margin:6px 0}
+.tec{margin-top:14px;color:var(--fraco);font-size:15px}.cod{display:inline-block;margin-top:8px;padding:10px 0;font-weight:600;color:var(--forte)}
+@media(max-width:700px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="dados"><div class="in">
+<h2>Ciência de dados</h2>
+<article class="proj"><div><div class="num">76 de 85</div><p>falhas de máquina detectadas no teste</p></div><div>
+<h3>Manutenção preditiva</h3><p>Modelo que lê sensores de uma máquina e avisa quando vale a pena inspecionar.</p>
+<ul><li>O limite de alerta foi escolhido pelo custo: na simulação, o gasto caiu 78%, supondo R$ 5.000 por falha e R$ 300 por inspeção.</li><li>Criei variáveis com sentido mecânico, como potência e esforço na ferramenta.</li><li>A base (AI4I 2020, UCI) é sintética. Em uma fábrica real, o desempenho tende a ser menor.</li></ul>
+<p class="tec">Python, Pandas, Scikit-learn</p><a class="cod" href="https://github.com/Guilherme-jean/manutencao-preditiva">Código da manutenção preditiva</a></div></article>
+<article class="proj"><div><div class="num">51%</div><p>dos cancelamentos estão nos 20% de clientes com maior risco</p></div><div>
+<h3>Previsão de cancelamento de clientes</h3><p>Ordena os clientes por risco, para a equipe comercial saber com quem falar primeiro.</p>
+<ul><li>A regressão logística empatou com um modelo mais complexo. Fiquei com a mais simples de explicar.</li><li>Contrato mensal tem 43% de cancelamento, contra 3% no de dois anos.</li><li>Base de exemplo da IBM, com 7.043 clientes de uma operadora fictícia.</li></ul>
+<p class="tec">Python, Pandas, Scikit-learn</p><a class="cod" href="https://github.com/Guilherme-jean/previsao-churn-clientes">Código da previsão de cancelamento</a></div></article>
+<article class="proj"><div><div class="num">4×</div><p>foi quanto cresceu a produtividade do milho entre 1961-65 e 2014-18</p></div><div>
+<h3>Produtividade agrícola no Brasil</h3><p>58 anos de soja, milho e trigo, comparação entre países e teste de previsão.</p>
+<ul><li>Na soja, o Brasil está perto dos Estados Unidos: 3,1 contra 3,3 t/ha. No milho, são 5,1 contra 11,4.</li><li>Para prever a soja do ano seguinte, o modelo não foi melhor do que repetir a última safra. Com cinco anos de antecedência, errou 26% menos.</li></ul>
+<p class="tec">Python, Pandas, NumPy, Matplotlib</p><a class="cod" href="https://github.com/Guilherme-jean/produtividade-agricola-brasil">Código da produtividade agrícola</a></div></article>
+</div></section>
+
+<style>
+#backend{background:var(--milho);color:#12251b}
+.apis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 44px;margin-top:34px}.apis article{border-top:4px solid #12251b;padding-top:18px;display:flex;flex-direction:column}
+.apis p{margin-top:10px}.apis ol{list-style:none;margin:18px 0;padding:0}.apis li{padding:9px 0;border-top:1px solid #12251b55}.apis .tec,.apis .cod{color:#12251b}.apis .tec{margin-top:auto}
+</style>
+<section class="band" id="backend"><div class="in">
+<h2>Back-end em Python</h2><p style="margin-top:12px">Três APIs com documentação, Docker e 36 testes automáticos no total.</p>
+<div class="apis">
+<article><h3>Estoque de almoxarifado</h3><p>Entradas, saídas por destino e alerta de reposição.</p><ol><li>Duas saídas simultâneas não retiram a mesma peça</li><li>Toda saída registra obra, setor ou máquina</li><li>Escrita protegida por chave de API</li></ol><p class="tec">FastAPI, SQLAlchemy, Pytest</p><a class="cod" href="https://github.com/Guilherme-jean/api-estoque-almoxarifado">Código da API de estoque</a></article>
+<article><h3>Manutenção de máquinas</h3><p>Ordens de serviço, preventivas por horímetro e indicadores.</p><ol><li>Calcula MTBF, MTTR e disponibilidade</li><li>Avisa antes de a preventiva vencer</li><li>Ordem encerrada não pode ser reaberta</li></ol><p class="tec">FastAPI, SQLAlchemy, Pytest</p><a class="cod" href="https://github.com/Guilherme-jean/api-manutencao-maquinas">Código da API de manutenção</a></article>
+<article><h3>Vendas e recebimentos</h3><p>Vendas parceladas, multa, juros e inadimplência.</p><ol><li>Nenhum centavo se perde na divisão das parcelas</li><li>Vencimento certo em fim de mês e ano bissexto</li><li>SQL escrito à mão e parametrizado</li></ol><p class="tec">Flask, SQL, Pytest</p><a class="cod" href="https://github.com/Guilherme-jean/api-vendas-recebimentos">Código da API de vendas</a></article>
+</div></div></section>
+
+<style>
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:44px 64px;margin-top:30px}
+dl{margin:14px 0 0}dl div{padding:14px 0;border-top:1px solid var(--linha)}dt{font-weight:600}dd{margin:2px 0 0;color:var(--fraco)}
+</style>
+<section class="band" id="trajetoria"><div class="in">
+<h2>Trajetória</h2>
+<div class="duas"><div><h3>Experiência</h3><dl>
+<div><dt>Montador de Estruturas Metálicas, Delta Industrial</dt><dd>Montagem seguindo padrões de qualidade e segurança</dd></div>
+<div><dt>Soldador, Stara</dt><dd>Solda MIG/MAG em peças de aço carbono e inox</dd></div>
+<div><dt>Auxiliar de Produção, Kuhn do Brasil</dt><dd>Apoio à produção e à soldagem de peças de aço carbono</dd></div></dl></div>
+<div><h3>Formação</h3><dl>
+<div><dt>Ciência de Dados e Back-end Python, EBAC</dt><dd>Em andamento</dd></div>
+<div><dt>Técnico em Mecatrônica, SENAI</dt><dd>Em andamento</dd></div>
+<div><dt>Técnico em Agropecuária, E.E.T. Fronteira Noroeste</dt><dd>Concluído em 2020</dd></div></dl></div></div>
+</div></section>
+
+<footer class="band" id="contato" style="background:var(--campo);color:#fff"><div class="in">
+<h2>Vamos conversar?</h2>
+<p style="margin-top:14px">Procuro vaga júnior ou estágio em dados ou back-end Python, em trabalho remoto. Moro em Santa Rosa, Rio Grande do Sul.</p>
+<p style="margin-top:20px;font-size:19px;font-weight:600;overflow-wrap:anywhere"><a href="mailto:guilhermepinto315@gmail.com">guilhermepinto315@gmail.com</a></p>
+<p style="margin-top:8px"><a href="https://github.com/Guilherme-jean">github.com/Guilherme-jean</a></p>
+<p style="margin-top:34px;font-size:14px;color:#d5e8d9">Projetos de estudo, desenvolvidos com apoio de IA (Claude).</p>
+</div></footer>
+<script>
+{
+  // Milho no Brasil, t/ha, 1961 a 2018 (FAO)
+  const milho = [1.31, 1.3, 1.31, 1.16, 1.38, 1.31, 1.38, 1.34, 1.31, 1.44, 1.34, 1.41, 1.43, 1.52, 1.5, 1.6, 1.63, 1.22, 1.44, 1.78, 1.83, 1.73, 1.75, 1.76, 1.87, 1.65, 1.98, 1.88, 2.06, 1.87, 1.81, 2.28, 2.53, 2.36, 2.6, 2.48, 2.62, 2.8, 2.78, 2.72, 3.4, 3.06, 3.73, 3.37, 3.04, 3.38, 3.79, 4.08, 3.71, 4.37, 4.21, 5.01, 5.25, 5.18, 5.54, 4.29, 5.62, 5.1];
+  const max = Math.max(...milho);
+  document.getElementById('lavoura').innerHTML = milho
+    .map(v => `<i style="height:${(v / max * 100).toFixed(1)}%"></i>`).join('');
+}
+</script>
+</body>
+</html>
